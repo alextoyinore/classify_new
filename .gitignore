@@ -1,0 +1,14 @@
+.env.example
+node_modules
+agent/node_modules
+agent/.env
+server/dist
+server/node_modules
+service-manager/node_modules
+service-manager/dist
+client/node_modules
+client/.env
+.env
+server/.env
+client/dist
+service-manager/.env

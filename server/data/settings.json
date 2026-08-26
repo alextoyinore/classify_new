@@ -1,0 +1,13 @@
+{
+  "schoolName": "McPherson University",
+  "schoolAcronym": "McU",
+  "schoolAddress": "",
+  "schoolEmail": "",
+  "schoolPhone": "",
+  "logoUrl": "",
+  "currentSession": "2025/2026",
+  "currentSemester": "SECOND",
+  "updatedAt": "2026-03-24T21:11:48.102Z",
+  "attendanceWeight": 10,
+  "examDeletionGraceDays": 3
+}
